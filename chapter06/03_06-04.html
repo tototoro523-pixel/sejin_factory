@@ -1,0 +1,37 @@
+<!-- 
+    Q. 스타일 값에 대한 정의가 다음과 같을 때 그림처럼 버튼의 스타일을 적용해보세요.
+ -->
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>06-04</title>
+  </head>
+  <body>
+    <div id="app">
+      <button :style="[ myColor, myLayout ]">버튼1</button>
+    </div>
+    <script src="https://unpkg.com/vue"></script>
+    <script type="text/javascript">
+      let vm = Vue.createApp({
+        name: 'App',
+        data() {
+          return {
+            myColor: {
+              // 배경색  보라색
+              backgroundColor: 'purple',
+              // 글자색  노란색
+              color: 'yellow',
+            },
+            myLayout: {
+              width: '150px',
+              height: '80px',
+              // 텍스트 중앙 정렬
+              textAlign: 'center',
+            },
+          };
+        },
+      }).mount('#app');
+    </script>
+  </body>
+</html>

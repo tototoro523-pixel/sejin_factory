@@ -1,0 +1,70 @@
+-----------------초기 설정------------------
+프로젝트명: todolist-app-router
+관련 패키지 인스톨
+개발 모드로 실행
+
+cd [작업 디렉터리 이동]
+
+npm init vue todolist-app-router  
+    ## router 기능 yes
+cd todolist-app-router
+npm install 
+npm install bootstrap@5 axios
+npm run dev
+
+
+## 불필요한 파일 삭제 - assets / component / views 폴더 내부 파일 삭제 
+## main.js파일에 bootstrap import 추가 
+import 'bootstrap/dist/css/bootstrap.css';
+-------------------------------------------
+Q. db-json을 다음과 같이 정의하세요. => 프로젝트 루트에 생성해서 정의하기 
+
+{
+  "todos": [
+    { "id": "1", "todo": "야구장", "desc": "프로야구 경기도 봐야합니다.", "done": false },
+    { "id": "2", "todo": "놀기", "desc": "노는 것도 중요합니다.", "done": false },
+    { "id": "3", "todo": "Vue 학습", "desc": "Vue 학습을 해야 합니다.", "done": false },
+    { "id": "4", "todo": "ES6 공부", "desc": "ES6공부를 해야 합니다.", "done": false }
+  ]
+}
+
+Q. db.json을 db로 하여 json-server를 REST 서버로 실행하세요.
+        npx json-server db.json     => 설치하려면 npm install json-server
+        웹 브라우저로 json-server에 접속함
+        todos 엔드 포인트를 확인하세요.
+
+
+Q. 페이지 컴포넌트와 일반 컴포넌트를 추가하기
+  각 컴포넌트의 템플릿에서는 컴포넌트 이름을 출력함
+      src/components/
+          Header.vue 
+          TodoItem.vue 
+      src/pages/
+          About.vue
+          AddTodo.vue
+          EditTodo.vue
+          Home.vue
+          NotFound.vue
+          TodoList.vue
+
+Q. 라우터 구성
+    경로              컴포넌트
+    /                 Home
+    /about            About
+    /todos            TodoList
+    /todos/add        AddTodo
+    /todos/edit/:id   EditTodo
+    그 외              NotFound
+
+Q. main.css 수정하기 => 없으면 만들기
+
+    body { margin: 0; padding: 0; font-family: sans-serif; }
+    .title { text-align: center; font-weight: bold; font-size: 20pt; }
+    .todo-done { text-decoration: line-through; }
+    .container { padding: 10px 10px 10px 10px; }
+    .panel-borderless { border: 0; box-shadow: none; }
+    .poniter { cursor: pointer; }
+
+
+Q. 기존 완성된 Todo 앱을 이번 프로젝트에 반영하세요.
+

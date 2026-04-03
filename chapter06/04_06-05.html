@@ -1,0 +1,44 @@
+<!-- 
+    Q. 버튼이 다음 그림과 같이 출력되도록 코드를 완성하세요.
+ -->
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>06-05</title>
+    <style>
+      .buttonColor {
+        /* 배경색 아쿠아 */
+        background-color: aqua;
+        /* 글자색 검정 */
+        color: black;
+      }
+      .buttonLayout {
+        /* 텍스트 중앙 정렬 */
+        text-align: center;
+        /* 폭 120px */
+        width: 120px;
+      }
+      .staticBorder {
+        /* 경계선 카키색 점섬 굵기 1px */
+        border: khaki dashed 1px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <button class="staticBorder" :class="myColor">테스트 버튼</button>
+    </div>
+    <script src="https://unpkg.com/vue"></script>
+    <script type="text/javascript">
+      let vm = Vue.createApp({
+        name: 'App',
+        data() {
+          return {
+            myColor: 'buttonColor buttonLayout',
+          };
+        },
+      }).mount('#app');
+    </script>
+  </body>
+</html>

@@ -1,0 +1,50 @@
+<!-- 
+    Q. 데이터 옵션이 다음과 같이 정의 되었을 때 
+        각 스타일 항목이 체크되었을 때 해당 스타일에 적용 
+        객체 주의!!
+ -->
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>06-08</title>
+    <style>
+      .btnColor {
+        background-color: aqua;
+        color: black;
+      }
+      .btnAlign {
+        text-align: center;
+        width: 120px;
+      }
+      .btnBorder {
+        border: khaki dashed 1px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <p>
+        <input type="checkbox" v-model="btnStyle.btnColor" />색상<br />
+        <input type="checkbox" v-model="btnStyle.btnAlign" />정렬,크기<br />
+        <input type="checkbox" v-model="btnStyle.btnBorder" />테두리선<br />
+      </p>
+      <button :class="btnStyle">버튼</button>
+    </div>
+    <script src="https://unpkg.com/vue"></script>
+    <script type="text/javascript">
+      let vm = Vue.createApp({
+        name: 'App',
+        data() {
+          return {
+            btnStyle: {
+              btnColor: false,
+              btnAlign: false,
+              btnBorder: false,
+            },
+          };
+        },
+      }).mount('#app');
+    </script>
+  </body>
+</html>

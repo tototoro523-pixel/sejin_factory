@@ -1,0 +1,46 @@
+## 작업 디렉터리 경로로 이동(VS Code 활용 시 드래그 등 이용 가능)
+cd [작업 디렉터리 경로]
+
+## 초기 vue 템플릿 설정 + 프로젝트명 slot-test
+npm init vue slot-test
+=> No 선택(all)
+
+## slot-test 디렉터리로 이동
+cd slot-test
+
+## 기본 패키지 설치 작업
+npm i 
+# (또는)
+npm install
+
+#### 실행
+npm run dev
+
+##### 기존 기본 컴포넌트와 스타일 파일들 모두 삭제 및 초기 작업
+## 위치 
+src/assets/*            ### assets 디렉터리 내 파일 삭제 
+src/components/*        ### icons 디렉터리 포함하여 .vue 파일 삭제
+src/main.js             ### main.css import 구문 삭제
+src/App.vue             ### 파일 내부 수정
+
+
+-------------------------------------------
+Q. slot-test 프로젝트에 다음의 처리를 진행하세요.
+        컴포넌트 추가하기 
+        CheckBox1.vue
+        NoSlotTest.vue 
+
+Q. CheckBox1 컴포넌트 정의하기  
+
+Q. NoSlotTest 컴포넌트 정의하기  
+    
+
+
+Q. App.vue를 다음과 같이 정의하고, 결과를 확인하세요.
+
+Q. 다음과 같이 CheckBox2 컴포넌트를 정의하세요
+
+Q. NoSlotTest와 동일하게 동작하도록 SlotTest 컴포넌트를 정으히사에ㅛ
+    템플릿 파트를 slot을 이용하는 형태로 변경하세요.
+
+Q. App.vue를 다음과 같이 수정하고 결과를 확인하세요.

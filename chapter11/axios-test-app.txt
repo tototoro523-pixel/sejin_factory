@@ -1,0 +1,43 @@
+-----------------초기 설정------------------
+프로젝트명: axios-test-app
+관련 패키지 인스톨
+개발 모드로 실행
+
+cd [작업 디렉터리 이동]
+
+npm init vue axios-test-app 
+cd axios-test-app
+npm install 
+npm install axios
+
+
+## 개발 모드로 실행 
+npm run dev
+
+
+## 불필요한 파일 삭제 
+=> component / assets 폴더 하위 파일
+
+-------------------------------------------
+Q. db-json을 다음과 같이 정의하세요. => 프로젝트 루트(프로젝트 경로)에 생성해서 정의하기 
+
+{
+  "todos": [
+    { "id": "1", "todo": "야구장", "desc": "프로야구 경기도 봐야합니다.", "done": false },
+    { "id": "2", "todo": "놀기", "desc": "노는 것도 중요합니다.", "done": false },
+    { "id": "3", "todo": "Vue 학습", "desc": "Vue 학습을 해야 합니다.", "done": false },
+    { "id": "4", "todo": "ES6 공부", "desc": "ES6공부를 해야 합니다.", "done": false }
+  ]
+}
+
+Q. db.json을 db로 하여 json-server를 REST 서버로 실행하세요.
+        npx json-server db.json     => 설치하려면 npm install json-server
+        웹 브라우저로 json-server에 접속함
+        todos 엔드 포인트를 확인하세요.
+
+
+
+Q. Thunder Client를 설치하세요
+    Thunder Client를 이용해서 todo REST 서버를 대상으로 CRUD 테스트를 진행하세요
+
+

@@ -1,0 +1,45 @@
+## 작업 디렉터리 경로로 이동(VS Code 활용 시 드래그 등 이용 가능)
+cd [작업 디렉터리 경로]
+
+## 초기 vue 템플릿 설정 + 프로젝트명 style-test
+npm init vue style-test
+=> No 선택(all)
+
+## style-test 디렉터리로 이동
+cd style-test
+
+## 기본 패키지 설치 작업
+npm i 
+# (또는)
+npm install
+
+#### 실행
+npm run dev
+
+##### 기존 기본 컴포넌트와 스타일 파일들 모두 삭제 및 초기 작업
+## 위치 
+src/assets/*            ### assets 디렉터리 내 파일 삭제 
+src/components/*        ### icons 디렉터리 포함하여 .vue 파일 삭제
+src/main.js             ### main.css import 구문 삭제
+src/App.vue             ### 파일 내부 수정
+
+
+-------------------------------------------
+Q. style-test 프로젝트에 다음의 처리를 진행하세요.
+   컴포넌트 3개를 추가 후 내용 작성하기 => style 조금 상이 
+        Child1.vue
+        Child2.vue
+        Child3.vue
+
+Q. App.vue에 Child1, Child2, Child3 컴포넌트를 
+    지역 컴포넌트로 배치하세요.
+
+
+Q. Child1, Child2의 <style>을 <style scoped>로 변경하고, 
+    브라우저 콘솔의 DOM을 확인하세요
+
+
+Q. Child3.vue을 <style>을 module로 설정한 경우 
+    다음 코드를 완성하세요
+
+----------------------------------------------------

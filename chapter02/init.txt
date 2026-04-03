@@ -1,0 +1,26 @@
+[이 chapter 실행 시 필요한 작업 명령어]
+npm init
+npm install --save-dev @babel/core @babel/cli @babel/preset-env core-js
+
+- src 폴더 만들고 아래 작업 
+npx babel src -d build 
+또는 
+package.json에 build 관련 스크립트 등록하기 => num run build 사용 가능해짐
+"build": "babel src -d build"
+예:
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "babel src -d build"
+  },
+
+추가적으로 type 값 module 입력 필요(ES6 모듈 사용을 위함) - package.json 파일에
+ "type": "module"
+예:
+{
+  "name": "chapter02",
+  "version": "1.0.0",
+  "main": "01_02-02.js",
+  "type": "module",
+    .....
+
+npm run build
